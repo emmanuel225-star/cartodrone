@@ -1,43 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
-  <title>Cartographie — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
-</head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données."
+    />
+    <title>Cartographie — CartoDrone</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="marque" href="../index.html">CartoDrone</a>
+      <nav class="navigation-site" aria-label="Menu principal">
+        <a href="../index.html">Accueil</a>
+        <a href="cartographie.html" aria-current="page">Cartographie</a>
+        <a href="fosse.html">Fosse &amp; sol</a>
+        <a href="analyses.html">Analyses du sol</a>
+        <a href="recommandation.html">Recommandation</a>
+        <a href="a-propos.html">À propos</a>
+        <a class="bouton-navigation" href="contact.html">Contact</a>
+      </nav>
+    </header>
 
-  <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+    <main>
 
-    <!-- TODO :
-      Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
-      planification de la mission, collecte, traitement, carte obtenue et surface.
-      Ajoutez votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-cartographie.md.
-    -->
-  </main>
+      <section class="conteneur-page-cartographie">
+        <p class="surtitre">Explorer / cartographie</p>
+        <h1>Une autre lecture du terrain</h1>
+        <p class="texte-intro">
+          Du relevé aérien aux points d'observation : situez chaque information
+          dans son contexte.
+        </p>
+        <span class="etiquette">Exemple pédagogique · données fictives</span>
+        <div class="commandes-carte">
+          <div class="rangee-bouton"></div>
+          <button class="choix-carte-choix-actif" type="button">
+            Vue aérienne
+          </button>
+          <button class="chpoix-carte" type="button">Points du sol</button>
+        </div>
+        <span class="surtitre">Parcelle pédagogique</span>
+        <div class="disposition-carte">
+          <div>
+            <div
+              class="visuel-visuel-carte"
+              role="img"
+              aria-label="Zone de la carte aérienne de la parcelle pédagogique"
+            ></div>
+            <div class="legende-carte">
+              <span>Limite de la parcelle</span
+              ><span>● Point de prélèvement</span
+              ><span>E02 Point sélectionné</span>
+            </div>
+          </div>
+          <aside class="panneau-point">
+            <span class="bouton-bouton-petit">E02 · Point sélectionné</span>
+            <h2>Au coeur de la parcelle</h2>
+            <p>Echantiollon de surface</p>
+            <dl>
+              <dt>Profondeur</dt>
+              <dd>0-20 cm</dd>
+              <dt>Observation</dt>
+              <dd>Sol brun, structure grumeleuse</dd>
+              <dt>Localisation GPS</dt>
+              <dd>A renseigner</dd>
+            </dl>
+            <p>
+              Données de démonstration, à remplacer par les relevés du terrain.
+            </p>
+            <a class="lien-doux" href="analyses.html">Voir les analyses →</a>
+          </aside>
+        </div>
+      </section>
+      <section class="section-douce-espacement-section">
+        <div class="conteneur">
+          <h2 class="titre-section">Comment cette carte prend-elle vie ?</h2>
+          <div class="grille-cartes trois grille-etapes">
+            <article>
+              <p class="surtitre">01</p>
+              <h3>Préparer la mission</h3>
+              <p>Définir la zone à observer et préparer le relevé GPS.</p>
+            </article>
+            <article>
+              <p class="surtitre">02</p>
+              <h3>Survoler et assembler</h3>
+              <p>Collecter les images puis construire une vue d’ensemble.</p>
+            </article>
+            <article>
+              <p class="surtitre">03</p>
+              <h3>Relier les observations</h3>
+              <p>Positionner la fosse et les échantillons sur la carte.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
-</body>
+    <footer class="pied-page">
+      <div class="conteneur-pied-page-haut">
+        <div>
+          <a class="marque-marque-pied-page" href="../index.html">CartoDrone</a>
+          <p>Observer la terre. Comprendre le vivant.</p>
+        </div>
+        <nav aria-label="Liens de pied de page">
+          <a href="a-propos.html">Le projet</a
+          ><a href="analyses.html">Ressources</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="conteneur-pied-page-bas">
+        <span>© 2026 CartoDrone · By Emmanuel Touré </span
+        ><span>Confidentialité · Accessibilité</span>
+      </div>
+    </footer>
+  </body>
 </html>
