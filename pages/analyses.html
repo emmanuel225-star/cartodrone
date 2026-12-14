@@ -1,43 +1,157 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Résultats et interprétation des analyses physico-chimiques du sol de la parcelle : pH, azote, phosphore, potassium, matière organique.">
-  <title>Analyses du sol — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
-</head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html" aria-current="page">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <h1>Analyses du sol</h1>
-
-    <!-- TODO :
-      Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
-      phosphore, potassium, matière organique…) : méthode, résultats, interprétation.
-      Ajoutez au moins un lien vers une ressource web fiable.
-      Ces résultats sont aussi ceux de analyseSol dans js/donnees.js.
-    -->
-  </main>
-
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Découvrez des exemples pédagogiques d'analyses physiques et chimiques du sol et leur interprétation."
+    />
+    <title>Analyses du sol — CartoDrone</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="entete-site">
+      <a class="marque" href="../index.html">CartoDrone</a>
+      <nav class="navigation-site" aria-label="Menu principal">
+        <a href="../index.html">Accueil</a
+        ><a href="cartographie.html">Cartographie</a
+        ><a href="fosse.html">Fosse &amp; sol</a
+        ><a href="analyses.html" aria-current="page">Analyses</a
+        ><a href="recommandation.html">Recommandations</a
+        ><a class="bouton-navigation" href="contact.html">Nous contacter</a>
+      </nav>
+    </header>
+    <main>
+      <section class="conteneur page-analyses">
+        <p class="surtitre">Comprendre / analyses du sol</p>
+        <h1>Des mesures pour<br />mieux comprendre.</h1>
+        <p class="texte-intro">
+          Découvrez ce que les propriétés physiques et chimiques racontent de
+          votre sol.
+        </p>
+        <span class="etiquette">Exemple pédagogique · résultats fictifs</span>
+        <div class="ligne-echantillon">
+          <span class="bouton bouton-petit">Échantillon E02 · 0-20 cm</span
+          ><span>Parcelle pédagogique / À analyser en démonstration</span>
+        </div>
+        <div class="grille-indicateurs">
+          <article class="carte-indicateur">
+            <p>pH eau</p>
+            <strong>6,7</strong><span>Sans unité</span
+            ><small>Mesure de l'acidité</small>
+          </article>
+          <article class="carte-indicateur">
+            <p>Matière organique</p>
+            <strong>2,3</strong><span>%</span
+            ><small>Fraction organique du sol</small>
+          </article>
+          <article class="carte-indicateur">
+            <p>Azote total</p>
+            <strong>0,12</strong><span>%</span
+            ><small>Quantité totale mesurée</small>
+          </article>
+          <article class="carte-indicateur">
+            <p>Carbone organique</p>
+            <strong>1,3</strong><span>%</span
+            ><small>Carbone de la matière organique</small>
+          </article>
+        </div>
+        <div class="panneaux-analyses">
+          <article class="panneau">
+            <h2>La texture du sol</h2>
+            <p>Répartition illustrative des particules minérales.</p>
+            <div
+              class="barre-texture"
+              aria-label="Argile 22 %, limon 38 %, sable 40 %"
+            >
+              <span></span><span></span><span></span>
+            </div>
+            <dl class="liste-texture">
+              <div>
+                <dt>Argile</dt>
+                <dd>22 %</dd>
+              </div>
+              <div>
+                <dt>Limon</dt>
+                <dd>38 %</dd>
+              </div>
+              <div>
+                <dt>Sable</dt>
+                <dd>40 %</dd>
+              </div>
+            </dl>
+            <p>
+              Une lecture à compléter par le contexte du terrain et la méthode
+              d'analyse.
+            </p>
+          </article>
+          <article class="panneau panneau-doux">
+            <h2>Les chiffres ne disent<br />pas tout.</h2>
+            <dl class="liste-explications">
+              <div>
+                <dt>Le pH</dt>
+                <dd>
+                  Il renseigne sur l'acidité du sol et influence la
+                  disponibilité des éléments.
+                </dd>
+              </div>
+              <div>
+                <dt>La matière organique</dt>
+                <dd>
+                  Elle contribue au fonctionnement biologique et à la structure
+                  du sol.
+                </dd>
+              </div>
+              <div>
+                <dt>L'azote total</dt>
+                <dd>
+                  Il ne correspond pas directement à l'azote disponible pour les
+                  plantes.
+                </dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+        <aside class="avis">
+          <strong>Des exemples, pas un diagnostic agronomique.</strong>
+          <p>
+            Ces valeurs sont fictives. Les résultats du laboratoire, les unités
+            et les méthodes doivent être intégrés avant toute recommandation.
+          </p>
+        </aside>
+      </section>
+      <section class="appel-action">
+        <div class="conteneur appel-action-interieur">
+          <div>
+            <h2>Et maintenant, quelle sera votre prochaine culture ?</h2>
+            <p>
+              Préparez la comparaison entre votre sol et les besoins d'une
+              culture.
+            </p>
+          </div>
+          <a class="bouton" href="recommandation.html"
+            >Vers les recommandations <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="pied-page">
+      <div class="conteneur pied-page-haut">
+        <div>
+          <a class="marque marque-pied-page" href="../index.html">CartoDrone</a>
+          <p>Observer la terre. Comprendre le vivant.</p>
+        </div>
+        <nav aria-label="Liens de pied de page">
+          <a href="a-propos.html">Le projet</a
+          ><a href="cartographie.html">Ressources</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="conteneur pied-page-bas">
+        <span>© 2026 CartoDrone · By Emmanuel Touré</span
+        ><span>Confidentialité · Accessibilité</span>
+      </div>
+    </footer>
+  </body>
 </html>
