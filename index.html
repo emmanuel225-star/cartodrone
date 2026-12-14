@@ -1,17 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CartoDrone relie cartographie par drone, observation du sol et analyses pour mieux comprendre le terrain.">
-  <title>Accueil — CartoDrone</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
-</head>
-<body>
-  <header class="entete-site">
-    <a class="marque" href="index.html">CartoDrone</a>
-    <nav class="navigation-site" aria-label="Menu principal">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="CartoDrone relie cartographie par drone, observation du sol et analyses pour mieux comprendre le terrain."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Accueil — CartoDrone</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="entete-site">
+      <a class="marque" href="index.html">CartoDrone</a>
+      <nav class="navigation-site" aria-label="Menu principal">
         <a href="index.html" aria-current="page">Accueil</a>
         <a href="pages/cartographie.html">Cartographie</a>
         <a href="pages/fosse.html">Fosse pédologique</a>
@@ -19,22 +28,152 @@
         <a href="pages/recommandation.html">Recommandation</a>
         <a href="pages/a-propos.html">À propos</a>
         <a href="pages/contact.html">Contact</a>
-    </nav>
-  </header>
+        <a class="bouton-navigation" href="pages/contact.html"
+          >Nous contacter</a
+        >
+      </nav>
+    </header>
 
-  <main>
-    <h1>CartoDrone</h1>
+    <main>
+      <h1>CartoDrone</h1>
+      <section class="introduction-acceuil-conteneur">
+        <div class="texte-introduction">
+          <span class="sutitre-pastille">Du ciel aux racines</span>
+          <h1>chaque sol a<br />une histoire<br />Explorer la votre.</h1>
+          <p>
+            De la cartographie par drone à l'analyse du sol , découvrez votre
+            terrain pour mieux comprendre ce qui peut y pousser.
+          </p>
+          <div class="rangee-boutons">
+            <a class="bouton" href="pages/cartographie.html"
+              >Explorer la cartographie <span aria-hidden="true">↗</span></a
+            >
+            <a class="line-texte" href="pages/a-propos.html"
+              >Le projet <span aria-hidden="true">→</span></a
+            >
+          </div>
+          <p class="micro-texte">Cartographier / comprendre /cultiver</p>
+        </div>
+        <div
+          class="visuel-visuel-grand"
+          role="img"
+          aria-label="Aperçu de la cartographieé"
+        ></div>
+      </section>
 
-    <!-- TODO :
-      Présentez le projet et son intérêt : à quoi sert ce site, pour qui
-      (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
-      Donnez un accès direct aux trois catégories (cartographie, fosse,
-      analyses du sol) et à l'outil de recommandation.
-    -->
-  </main>
+      <section class="bande-etapes" aria-label="Notre approche">
+        <div class="interieur-bande-etape-conteneur">
+          <article>
+            <span>01</span>
+            <div>
+              <h2>Prendre de la hauteur</h2>
+              <p>observer le terrain par drone.</p>
+            </div>
+          </article>
+          <article>
+            <span>02</span>
+            <div>
+              <h2>Lire sous la surface</h2>
+              <p>Comprendre les horizons du sol.</p>
+            </div>
+          </article>
+          <article>
+            <span>03</span>
+            <div>
+              <h2>Eclairer ses choix</h2>
+              <p>Relier le sol aux cultures.</p>
+            </div>
+          </article>
+        </div>
+      </section>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
-</body>
+      <section class="conteneur espacement-section">
+        <p class="surtitre">Le terrain sous tous ses angles</p>
+        <h2 class="titre-section">Observer. Comprendre. Agir.</h2>
+        <div class="grille-cartes trois">
+          <article class="carte-contour">
+            <p class="surtitre">01 / Cartographie</p>
+            <h3>Le terrain prend forme</h3>
+            <p>
+              Repérez les limites de la parcelle et les points d'observation sur
+              une même carte.
+            </p>
+            <a class="lien-texte" href="pages/cartographie.html"
+              >Explorer la carte ↗</a
+            >
+          </article>
+          <article class="carte-contour">
+            <p class="surtitre">02 / Pédologie</p>
+            <h3>Sous nos pieds, le vivant</h3>
+            <p>
+              Découvrez comment une fosse révèle les différentes couches du sol.
+            </p>
+            <a class="lien-texte" href="pages/fosse.html"
+              >Découvrir la fosse ↗</a
+            >
+          </article>
+          <article class="carte-contour">
+            <p class="surtitre">03 / Analyses</p>
+            <h3>Des mesures qui éclairent</h3>
+            <p>
+              Apprenez à lire les propriétés physiques et chimiques de votre
+              terrain.
+            </p>
+            <a class="lien-texte" href="pages/analyses.html"
+              >Lire les analyses ↗</a
+            >
+          </article>
+        </div>
+      </section>
+
+      <section class="section-colonnes-section-douce">
+        <div class="conteneur-disposition-colonnes">
+          <div class="visuel-visuel-moyen">
+            <div>
+              <p class="surtitre">Le savoir doit se partager</p>
+              <h2>Duterrain l'écran.</h2>
+              <p>
+                Suivez les étapes d'un relevé par drone et de l'étude du sol, au
+                plus près des gestes.
+              </p>
+              <a class="lien-texte" href="pages/a-propos.html"
+                >Capsules vidéo à intégrer</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="appel-action">
+        <div class="conteneur-appel-action-interieur">
+          <h2>Et si votre prochaine culture<br />commençait par votre sol ?</h2>
+          <p>Comparez les besoins des cultures avec vos résultats d'analyse.</p>
+        </div>
+        <a class="bouton" href="pages/recommandation.html"
+          >Choisir une culture <span aria-hidden="true">↗</span></a
+        >
+      </section>
+    </main>
+
+    <footer class="pied-page">
+      <div class="conteneur pied-page-haut">
+        <div>
+          <a class="marque marque-pied-page" href="index.html">CartoDrone</a>
+          <p>Observer la terre. Comprendre le vivant.</p>
+        </div>
+        <nav aria-label="Liens de pied de page">
+          <a href="pages/a-propos.html">Le projet</a
+          ><a href="pages/cartographie.html">Ressources</a
+          ><a href="pages/contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="conteneur pied-page-bas">
+        <span>© 2026 CartoDrone · By Emmanuel Touré</span
+        ><span
+          ><a href="pages/contact.html">Confidentialité</a> ·
+          Accessibilité</span
+        >
+      </div>
+    </footer>
+  </body>
 </html>
