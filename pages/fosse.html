@@ -1,43 +1,136 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
-  <title>Fosse pédologique — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
-</head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html" aria-current="page">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain."
+    />
+    <title>Fosse pédologique — CartoDrone</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a href="../index.html">CartoDrone</a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li>
+            <a href="fosse.html" aria-current="page">Fosse pédologique</a>
+          </li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li>
+            <a class="bouton-navigation" href="contact.html">Nous contacter</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
 
-  <main>
-    <h1>La fosse pédologique</h1>
+    <main>
+      <section class="conteneur">
+        <p class="surtitre">Comprendre / fosse pédologique</p>
+        <h1>Sous la surface,<br />un monde à comprendre.</h1>
+        <p class="texte-intro">
+          Une coupe dans le terrain pour observer sa structure , ses racines et
+          les horizons qui le composent.
+        </p>
+        <div class="disposition-colonnes-disposition-fosse">
+          <div
+            class="visuel-visuel-fosse"
+            role="img"
+            aria-label="Emplacement de la photographie du profil de sol"
+          ></div>
+          <div class="contenu-horizons">
+            <span class="etiquette"
+              >Profil simplifié · exemple pédagogique</span
+            >
+            <h2>Lire le sol, couche après couche.</h2>
+            <ol class="liste-horizons">
+              <li>
+                <span class="repere-horizon-a">A</span>
+                <div>
+                  <h3>L'horizon de surface</h3>
+                  <p>
+                    Une couche enrichie par la matière organique, où peuvent
+                    s'accumuler certains éléments.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="repere-horizon-b">B</span>
+                <div>
+                  <h3>l'horizon sous-jacent</h3>
+                  <p>
+                    Une zone d'évolution du sol où peuvent s'accumuler certains
+                    éléments.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="repere-horizon-c">C</span>
+                <div>
+                  <h3>Le materiau parental</h3>
+                  <p>
+                    Un matériau peu transformé à partir duquel le sol peut se
+                    former.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+      <section class="section-douce espacement-section">
+        <div class="conteneur">
+          <h2 class="titre-section">
+            Du premier coup de pioche à l'observation.
+          </h2>
+          <div class="grille-cartes trois grille-etapes">
+            <article>
+              <p class="surtitre">01</p>
+              <h3>Choisir l'emplacement</h3>
+              <p>
+                Reperer un point représentatif et verifier les conditions de
+                sécurité.
+              </p>
+            </article>
+            <article>
+              <p class="surtitre">02</p>
+              <h3>Ouvrir et décrire</h3>
+              <p>
+                Dégager un profil lisible, distinguer les couches et leur
+                aspect.
+              </p>
+            </article>
+            <article>
+              <p class="surtitre">03</p>
+              <h3>Prélever et documenter</h3>
+              <p>Identifier les échantillons, relever leur et photographier.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="conteneur bande-appel-action">
+        <div>
+          <h2>L'observation est un début.<br />Les analyses vont plus loin.</h2>
+          <p>Reliez ce que vous voyez aux propriétés mesurées du sol.</p>
+        </div>
+        <a class="bouton" href="analyses.html"
+          >Découvrir les analyses <span aria-hidden="true">↗</span></a
+        >
+      </section>
+    </main>
 
-    <!-- TODO :
-      Expliquez comment réaliser une fosse pédologique et décrivez les horizons
-      observés (profondeur, couleur, texture, structure, racines), avec vos photos,
-      votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-fosse.md.
-    -->
-  </main>
-
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
-</body>
+    <footer>
+      <div class="conteneur-footer">
+        <span>© 2026 CartoDrone · By Emmanuel Touré</span>
+        <span>Confidentialité · Accessibilité</span>
+      </div>
+    </footer>
+  </body>
 </html>
