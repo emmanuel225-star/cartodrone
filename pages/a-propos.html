@@ -1,42 +1,164 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Le projet CartoDrone : contexte, auteur, partenaires, sources et crédits.">
-  <title>À propos — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
-</head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html" aria-current="page">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <h1>À propos</h1>
-
-    <!-- TODO :
-      Présentez-vous, le contexte du projet (formation, cours de pédologie),
-      les partenaires du terrain, les sources de vos données et les crédits
-      des images et des vidéos.
-    -->
-  </main>
-
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="À propos du projet pédagogique CartoDrone, qui relie observation du terrain, cartographie et pédologie."
+    />
+    <title>À propos — CartoDrone</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="entete-site">
+      <a class="marque" href="../index.html">CartoDrone</a>
+      <nav class="navigation-site" aria-label="Menu principal">
+        <a href="../index.html">Accueil</a
+        ><a href="cartographie.html">Cartographie</a
+        ><a href="fosse.html">Fosse &amp; sol</a
+        ><a href="analyses.html">Analyses</a
+        ><a href="recommandation.html">Recommandations</a
+        ><a class="bouton-navigation" href="contact.html">Nous contacter</a>
+      </nav>
+    </header>
+    <main>
+      <section class="conteneur intro-projet">
+        <div>
+          <p class="surtitre">À propos / le projet</p>
+          <h1>La technologie au service<br />de la terre.</h1>
+          <p class="texte-intro">
+            CartoDrone relie le regard du drone à l'observation du sol pour
+            rendre la pédologie concrète, visuelle et accessible.
+          </p>
+          <p>
+            Un projet d'apprentissage à la croisée du développement web, de
+            l'agronomie et de la cartographie.
+          </p>
+        </div>
+        <div
+          class="visuel visuel-projet"
+          role="img"
+          aria-label="Visuel du projet CartoDrone"
+        ></div>
+      </section>
+      <section class="section-douce espacement-section">
+        <div class="conteneur">
+          <h2 class="titre-section">
+            Apprendre en faisant.<br />Partager en expliquant.
+          </h2>
+          <div class="grille-cartes trois">
+            <article class="carte-simple">
+              <span>01</span>
+              <h3>Observer avec précision</h3>
+              <p>
+                Croiser les images aériennes, les relevés GPS et les
+                observations de terrain.
+              </p>
+            </article>
+            <article class="carte-simple">
+              <span>02</span>
+              <h3>Comprendre le vivant</h3>
+              <p>
+                Relier la structure et les propriétés du sol aux besoins des
+                plantes.
+              </p>
+            </article>
+            <article class="carte-simple">
+              <span>03</span>
+              <h3>Rendre le savoir utile</h3>
+              <p>
+                Transformer les observations en contenus pédagogiques et en aide
+                à la réflexion.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="conteneur espacement-section">
+        <h2 class="titre-section">
+          Pensé pour apprendre.<br />Utile pour échanger.
+        </h2>
+        <div class="texte-deux-colonnes">
+          <article>
+            <h3>Pour les apprenants</h3>
+            <p>
+              Explorer les étapes d'une étude de terrain et comprendre les
+              résultats à travers des explications et des capsules vidéo.
+            </p>
+          </article>
+          <article>
+            <h3>Pour les agriculteurs</h3>
+            <p>
+              Mieux situer les propriétés du sol et préparer le dialogue autour
+              du choix des cultures et des apports.
+            </p>
+          </article>
+        </div>
+        <div class="section-ressources">
+          <h2>Du terrain à la restitution.</h2>
+          <p>
+            Les supports prévus pour documenter la démarche et partager les
+            observations.
+          </p>
+          <ul class="liste-ressources">
+            <li>
+              <span>01</span>
+              <div>
+                <strong>Rapport de cartographie</strong>
+                <p>
+                  Collecte des images, relevés GPS et lecture de la parcelle.
+                </p>
+              </div>
+              <span>À intégrer</span>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <strong>Rapport pédologique</strong>
+                <p>Réalisation de la fosse, description et structure du sol.</p>
+              </div>
+              <span>À intégrer</span>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <strong>Capsules vidéo</strong>
+                <p>Les gestes et les étapes clés, expliqués sur le terrain.</p>
+              </div>
+              <span>À intégrer</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="appel-action">
+        <div class="conteneur appel-action-interieur">
+          <div>
+            <h2>Les bonnes idées se cultivent ensemble.</h2>
+            <p>Une question ou une ressource à partager ? Parlons-en.</p>
+          </div>
+          <a class="bouton" href="contact.html"
+            >Nous contacter <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="pied-page">
+      <div class="conteneur pied-page-haut">
+        <div>
+          <a class="marque marque-pied-page" href="../index.html">CartoDrone</a>
+          <p>Observer la terre. Comprendre le vivant.</p>
+        </div>
+        <nav aria-label="Liens de pied de page">
+          <a href="a-propos.html">Le projet</a
+          ><a href="cartographie.html">Ressources</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="conteneur pied-page-bas">
+        <span>© 2026 CartoDrone · By Emmanuel Touré</span
+        ><span>Confidentialité · Accessibilité</span>
+      </div>
+    </footer>
+  </body>
 </html>
