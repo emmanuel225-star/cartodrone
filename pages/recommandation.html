@@ -1,45 +1,146 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter.">
-  <title>Recommandation — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/donnees.js" defer></script>
-  <script src="../js/script.js" defer></script>
-</head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html" aria-current="page">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter."
+    />
+    <title>Recommandation — CartoDrone</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/donnees.js" defer></script>
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a href="../index.html">CartoDrone</a>
+      <nav class="navigation-principale" aria-label="Menu principal">
+        <a href="../index.html">Accueil</a>
+        <a href="cartographie.html">Cartographie</a>
+        <a href="fosse.html">Fosse pédologique</a>
+        <a href="analyses.html">Analyses du sol</a>
+        <a href="recommandation.html" aria-current="page">Recommandation</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
 
-  <main>
-    <h1>Outil de recommandation de cultures</h1>
+    <main>
+      <section class="conteneur-page-recommandations">
+        <p class="surtitre">Agir / Recommandations</p>
+        <h1>La bonne culture<br />commence par le sol.</h1>
+        <p class="texte-intro">
+          Un parcours guidé pour comparer les besoins d'une culture aux
+          propriétes de votre terrain.
+        </p>
+      </section>
+      <section class="corps-de-la-page">
+        <ol class="liste-etapes">
+          <li class="etape-active"><span>01</span>Choisir sa culture</li>
+          <li><span>02</span>Vérifier les données</li>
+          <li><span>03</span>Lire la recommandation</li>
+        </ol>
+        <div class="grille-recommandations">
+          <form class="formulaire-culture">
+            <h2>Votre culture, votre terrain.</h2>
+            <p class="surtitre">01 / votre projet</p>
+            <label for="culture">Culture à étudier</label>
+            <select name="culture" id="culture">
+              <option value="mais" selected>Mais tendre</option>
+            </select>
+            <label for="parcelle">Parcelle</label>
+            <select name="parcelle" id="parcelle">
+              <option>Parcelle pédagogique</option>
+            </select>
+            <label for="echantillon">Echantillon de référence</label>
+            <select name="echantillon" id="echantillon">
+              <option>E02 · surface · 0-20 cm</option>
+            </select>
+            <aside class="note-echantillon">
+              <strong>Exemple fictif</strong>
+              <p>pH eau 6,7 · Matière organique 2,3 %</p>
+              <span
+                >Valeurs fictives. Importez les résultats validés pour
+                poursuivre.</span
+              >
+            </aside>
+            <button class="bouton-bouton-pleine-largeur" type="button">
+              Vérifier mes données <span aria-hidden="true">→</span>
+            </button>
+          </form>
+          <aside class="resultat recommandation">
+            <span class="etiquette-etiquette-citron"
+              >Etape suivante · à compléter</span
+            >
+            <h2>Ce terrain convient-il<br />au mais tendre ?</h2>
+            <h3>La compatibilité reste à déterminer.</h3>
+            <p>
+              un resultat fiable nécessite des analyse réelles et des références
+              agronomiques adaptées au contexte.
+            </p>
+            <ul>
+              <li>Résultats de laboratoire validés</li>
+              <li>Besoins de la culture et objectif de rendement</li>
+              <li>Contexte : eau, climat et historique du terrain</li>
+            </ul>
+            <small
+              >Aucune décision de fertilisation n'est produite à partir de ces
+              seules données fictives.</small
+            >
+          </aside>
+        </div>
+        <section class="section-elements-nutritifs">
+          <h2>Les apports à prévoir</h2>
+          <p>
+            Le bilan s'affichera après validation des données et de la méthode
+            de calcul.
+          </p>
+          <dl class="liste-elements-nutritifs">
+            <div>
+              <dt>Azote (N)</dt>
+              <dd>-kg/ha</dd>
+              <small>En attente des données</small>
+            </div>
+            <div>
+              <dt>Phosphore (P₂O₅)</dt>
+              <dd>-kg/ha</dd>
+              <small>En attente de données</small>
+            </div>
+            <div>
+              <dt>Potassium (K₂O)</dt>
+              <dd>-kg/ha</dd>
+              <small>En attente des données</small>
+            </div>
+            <div>
+              <dt>Carbone organique</dt>
+              <dd>A qualifier</dd>
+              <small>En attente des données</small>
+            </div>
+          </dl>
+          <p>
+            Les teneurs totales ne sont pas des disponibilités immédiates. Tout
+            apport doit etre évalué dans son contexte agronomique.
+          </p>
+        </section>
+      </section>
+      <section class="section-douce-bande-appel-action">
+        <div class="conteneur-appel-action-interireur">
+          <h2>Comprendre avant de fertiliser.</h2>
+          <p>
+            Revenez aux analyses pour comprendre les indicateurs utilisés dans
+            la comparaison.
+          </p>
+        </div>
+        <a class="lien-doux" href="analyses.html">Relire les analyses →</a>
+      </section>
+    </main>
 
-    <!-- TODO :
-      L'utilisateur choisit une culture. La page lui indique :
-      - si la culture peut réussir ou non dans les conditions actuelles du sol ;
-      - les quantités de chaque élément à ajouter (par hectare et pour la parcelle).
-      Les données sont dans js/donnees.js (chargé avant script.js, voir le <head>),
-      la logique dans js/script.js, section OUTIL DE RECOMMANDATION.
-    -->
-  </main>
-
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
-</body>
+    <footer>
+      <div class="conteneur-footer">
+        <span>© 2026 CartoDrone · By Emmanuel Touré</span>
+        <span>Confidentialité · Accessibilité</span>
+      </div>
+    </footer>
+  </body>
 </html>
