@@ -1,43 +1,185 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
-  <title>Contact — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
-</head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <h1>Contact</h1>
-
-    <!-- TODO :
-      Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
-      ajoutez des champs utiles aux visiteurs (profil, objet de la demande,
-      culture concernée…). Chaque champ a son <label>. La validation et les
-      messages sont gérés en JavaScript (section FORMULAIRE DE CONTACT de js/script.js).
-    -->
-  </main>
-
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Contactez l'équipe CartoDrone pour poser une question, partager une observation ou proposer une ressource."
+    />
+    <title>Contact — CartoDrone</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="entete-site">
+      <a class="marque" href="../index.html">CartoDrone</a>
+      <nav class="navigation-site" aria-label="Menu principal">
+        <a href="../index.html">Accueil</a
+        ><a href="cartographie.html">Cartographie</a
+        ><a href="fosse.html">Fosse &amp; sol</a
+        ><a href="analyses.html">Analyses</a
+        ><a href="recommandation.html">Recommandations</a
+        ><a class="bouton-navigation" href="contact.html" aria-current="page"
+          >Nous contacter</a
+        >
+      </nav>
+    </header>
+    <main>
+      <section class="conteneur page-contact">
+        <p class="surtitre">Contact / échangeons</p>
+        <h1>Cultivons le dialogue.</h1>
+        <p class="texte-intro">
+          Une question sur le projet, une observation ou une idée à partager ?
+          Nous sommes à votre écoute.
+        </p>
+        <div class="disposition-contact">
+          <aside class="carte-contact">
+            <h2>Un terrain commun :<br />la curiosité.</h2>
+            <p>
+              CartoDrone est un projet pédagogique. Chaque échange peut enrichir
+              notre façon d'observer et d'expliquer.
+            </p>
+            <ol>
+              <li>
+                <span>01</span>
+                <h3>Comprendre le projet</h3>
+                <p>La démarche, les outils et les contenus pédagogiques.</p>
+              </li>
+              <li>
+                <span>02</span>
+                <h3>Parler du terrain</h3>
+                <p>Une observation sur la carte, la fosse ou les analyses.</p>
+              </li>
+              <li>
+                <span>03</span>
+                <h3>Partager une ressource</h3>
+                <p>Une idée, une référence ou un retour d'expérience.</p>
+              </li>
+            </ol>
+          </aside>
+          <div class="bloc-formulaire-contact">
+            <h2>Écrivez-nous</h2>
+            <p>Les champs marqués d'un * sont obligatoires.</p>
+            <form class="formulaire-contact" action="#" method="post">
+              <div class="rangee-champs">
+                <div class="champ">
+                  <label for="prenom">Prénom *</label
+                  ><input
+                    id="prenom"
+                    name="prenom"
+                    autocomplete="given-name"
+                    placeholder="Votre prénom"
+                    required
+                  />
+                </div>
+                <div class="champ">
+                  <label for="nom">Nom *</label
+                  ><input
+                    id="nom"
+                    name="nom"
+                    autocomplete="family-name"
+                    placeholder="Votre nom"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="champ">
+                <label for="email">Adresse e-mail *</label
+                ><input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="vous@gmail.com"
+                  required
+                />
+              </div>
+              <div class="rangee-champs">
+                <div class="champ">
+                  <label for="profil">Vous êtes</label
+                  ><select id="profil" name="profil">
+                    <option value="">Sélectionner un profil</option>
+                    <option>Apprenant·e</option>
+                    <option>Agriculteur·rice</option>
+                    <option>Autre</option>
+                  </select>
+                </div>
+                <div class="champ">
+                  <label for="sujet">Sujet *</label
+                  ><select id="sujet" name="sujet" required>
+                    <option value="">Choisir un sujet</option>
+                    <option>Le projet</option>
+                    <option>Cartographie</option>
+                    <option>Fosse et analyses</option>
+                    <option>Autre</option>
+                  </select>
+                </div>
+              </div>
+              <div class="champ">
+                <label for="message">Votre message *</label
+                ><textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Décrivez votre question ou votre idée…"
+                  required
+                ></textarea>
+              </div>
+              <label class="consentement"
+                ><input type="checkbox" name="consentement" required /><span
+                  >J'accepte que mes informations soient utilisées pour répondre
+                  à ma demande.*</span
+                ></label
+              >
+              <button class="bouton bouton-pleine-largeur" type="submit">
+                Envoyer le message <span aria-hidden="true">↗</span>
+              </button>
+              <p class="note-formulaire">
+                Maquette de formulaire : aucun message n'est envoyé.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section class="section-douce espacement-section">
+        <div class="conteneur">
+          <h2 class="titre-section">Avant de nous écrire</h2>
+          <div class="texte-deux-colonnes">
+            <article>
+              <h3>Les données présentées sont-elles réelles ?</h3>
+              <p>
+                Les exemples de cette maquette sont fictifs. Les relevés et
+                résultats validés seront intégrés au projet.
+              </p>
+            </article>
+            <article>
+              <h3>L'outil remplace-t-il un conseil agronomique ?</h3>
+              <p>
+                Non. Il accompagne l'apprentissage et la réflexion ; toute
+                décision doit être validée dans son contexte.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="pied-page">
+      <div class="conteneur pied-page-haut">
+        <div>
+          <a class="marque marque-pied-page" href="../index.html">CartoDrone</a>
+          <p>Observer la terre. Comprendre le vivant.</p>
+        </div>
+        <nav aria-label="Liens de pied de page">
+          <a href="a-propos.html">Le projet</a
+          ><a href="cartographie.html">Ressources</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="conteneur pied-page-bas">
+        <span>© 2026 CartoDrone · By Emmanuel Touré</span
+        ><span>Confidentialité · Accessibilité</span>
+      </div>
+    </footer>
+  </body>
 </html>
