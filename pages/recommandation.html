@@ -13,29 +13,27 @@
     <script src="../js/script.js" defer></script>
   </head>
   <body>
-    <header>
-      <a href="../index.html">CartoDrone</a>
-      <nav class="navigation-principale" aria-label="Menu principal">
+    <header class="entete-site">
+      <a class="marque" href="../index.html">CartoDrone</a>
+      <nav class="navigation-site" aria-label="Menu principal">
         <a href="../index.html">Accueil</a>
         <a href="cartographie.html">Cartographie</a>
         <a href="fosse.html">Fosse pédologique</a>
         <a href="analyses.html">Analyses du sol</a>
         <a href="recommandation.html" aria-current="page">Recommandation</a>
         <a href="a-propos.html">À propos</a>
-        <a href="contact.html">Contact</a>
+        <a class="bouton-navigation" href="contact.html">Contact</a>
       </nav>
     </header>
 
     <main>
-      <section class="conteneur-page-recommandations">
+      <section class="conteneur page-recommandations">
         <p class="surtitre">Agir / Recommandations</p>
         <h1>La bonne culture<br />commence par le sol.</h1>
         <p class="texte-intro">
           Un parcours guidé pour comparer les besoins d'une culture aux
           propriétes de votre terrain.
         </p>
-      </section>
-      <section class="corps-de-la-page">
         <ol class="liste-etapes">
           <li class="etape-active"><span>01</span>Choisir sa culture</li>
           <li><span>02</span>Vérifier les données</li>
@@ -65,12 +63,12 @@
                 poursuivre.</span
               >
             </aside>
-            <button class="bouton-bouton-pleine-largeur" type="button">
+            <button class="bouton bouton-pleine-largeur" type="button">
               Vérifier mes données <span aria-hidden="true">→</span>
             </button>
           </form>
-          <aside class="resultat recommandation">
-            <span class="etiquette-etiquette-citron"
+          <aside class="resultat-recommandation">
+            <span class="etiquette etiquette-citron"
               >Etape suivante · à compléter</span
             >
             <h2>Ce terrain convient-il<br />au mais tendre ?</h2>
@@ -124,20 +122,35 @@
           </p>
         </section>
       </section>
-      <section class="section-douce-bande-appel-action">
-        <div class="conteneur-appel-action-interireur">
-          <h2>Comprendre avant de fertiliser.</h2>
-          <p>
-            Revenez aux analyses pour comprendre les indicateurs utilisés dans
-            la comparaison.
-          </p>
+      <section class="section-douce">
+        <div class="conteneur appel-action-interieur">
+          <div>
+            <h2>Comprendre avant de fertiliser.</h2>
+            <p>
+              Revenez aux analyses pour comprendre les indicateurs utilisés dans
+              la comparaison.
+            </p>
+          </div>
+          <a class="bouton" href="analyses.html"
+            >Relire les analyses <span aria-hidden="true">↗</span></a
+          >
         </div>
-        <a class="lien-doux" href="analyses.html">Relire les analyses →</a>
       </section>
     </main>
 
-    <footer>
-      <div class="conteneur-footer">
+    <footer class="pied-page">
+      <div class="conteneur pied-page-haut">
+        <div>
+          <a class="marque marque-pied-page" href="../index.html">CartoDrone</a>
+          <p>Observer la terre. Comprendre le vivant.</p>
+        </div>
+        <nav aria-label="Liens de pied de page">
+          <a href="a-propos.html">Le projet</a>
+          <a href="cartographie.html">Ressources</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="conteneur pied-page-bas">
         <span>© 2026 CartoDrone · By Emmanuel Touré</span>
         <span>Confidentialité · Accessibilité</span>
       </div>
