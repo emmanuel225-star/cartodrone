@@ -14,7 +14,7 @@
       rel="stylesheet"
     />
     <title>Accueil — CartoDrone</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style.css"/>
     <script src="js/script.js" defer></script>
   </head>
   <body>
@@ -27,7 +27,6 @@
         <a href="pages/analyses.html">Analyses du sol</a>
         <a href="pages/recommandation.html">Recommandation</a>
         <a href="pages/a-propos.html">À propos</a>
-        <a href="pages/contact.html">Contact</a>
         <a class="bouton-navigation" href="pages/contact.html"
           >Nous contacter</a
         >
@@ -35,11 +34,10 @@
     </header>
 
     <main>
-      <h1>CartoDrone</h1>
-      <section class="introduction-acceuil-conteneur">
+      <section class="conteneur introduction-accueil">
         <div class="texte-introduction">
-          <span class="sutitre-pastille">Du ciel aux racines</span>
-          <h1>chaque sol a<br />une histoire<br />Explorer la votre.</h1>
+          <span class="pastille">Du ciel aux racines</span>
+          <h1>chaque sol à<br />une histoire<br />Explorer la votre.</h1>
           <p>
             De la cartographie par drone à l'analyse du sol , découvrez votre
             terrain pour mieux comprendre ce qui peut y pousser.
@@ -48,42 +46,47 @@
             <a class="bouton" href="pages/cartographie.html"
               >Explorer la cartographie <span aria-hidden="true">↗</span></a
             >
-            <a class="line-texte" href="pages/a-propos.html"
+            <a class="lien-texte" href="pages/a-propos.html"
               >Le projet <span aria-hidden="true">→</span></a
             >
           </div>
           <p class="micro-texte">Cartographier / comprendre /cultiver</p>
         </div>
-        <div
-          class="visuel-visuel-grand"
-          role="img"
-          aria-label="Aperçu de la cartographieé"
-        ></div>
+        <figure>
+          <img
+            src="images/img1.jpeg"
+            alt="Vue de la parcelle depuis les aires"
+          />
+        </figure>
       </section>
 
       <section class="bande-etapes" aria-label="Notre approche">
-        <div class="interieur-bande-etape-conteneur">
+        <div class="conteneur interieur-bande-etapes">
           <article>
             <span>01</span>
             <div>
               <a href="pages/cartographie.html">
-              <h2>Cartographie</h2>
-              <p>observer le terrain par drone.</p></a>
+                <h2>Cartographie</h2>
+                <p>observer le terrain par drone.</p></a
+              >
             </div>
           </article>
           <article>
             <span>02</span>
             <div>
               <a href="pages/fosse.html">
-              <h2>Fosses</h2>
-              <p>Comprendre les horizons du sol.</p></a>
+                <h2>Fosses & sol</h2>
+                <p>Comprendre les horizons du sol.</p></a
+              >
             </div>
           </article>
           <article>
             <span>03</span>
-            <div><a href="pages/recommandation.html">
-              <h2>Recommandation</h2>
-              <p>Relier le sol aux cultures.</p></a>
+            <div>
+              <a href="pages/recommandation.html">
+                <h2>Recommandation</h2>
+                <p>Relier le sol aux cultures.</p></a
+              >
             </div>
           </article>
         </div>
@@ -128,32 +131,37 @@
         </div>
       </section>
 
-      <section class="section-colonnes-section-douce">
-        <div class="conteneur-disposition-colonnes">
-          <div class="visuel-visuel-moyen">
-            <div>
-              <p class="surtitre">Le savoir doit se partager</p>
-              <h2>Duterrain l'écran.</h2>
-              <p>
-                Suivez les étapes d'un relevé par drone et de l'étude du sol, au
-                plus près des gestes.
-              </p>
-              <a class="lien-texte" href="pages/a-propos.html"
-                >Capsules vidéo à intégrer</a
-              >
-            </div>
+      <section class="section-douce section-colonnes">
+        <div class="conteneur disposition-colonnes">
+          <figure>
+            <video src="" controls muted -></video>
+          </figure>
+          <div>
+            <p class="surtitre">Le savoir doit se partager</p>
+            <h2>Du terrain à l'écran.</h2>
+            <p>
+              Suivez les étapes d'un relevé par drone et de l'étude du sol, au
+              plus près des gestes.
+            </p>
+            <a class="lien-texte" href="pages/a-propos.html"></a>
           </div>
         </div>
       </section>
 
       <section class="appel-action">
-        <div class="conteneur-appel-action-interieur">
-          <h2>Et si votre prochaine culture<br />commençait par votre sol ?</h2>
-          <p>Comparez les besoins des cultures avec vos résultats d'analyse.</p>
+        <div class="conteneur appel-action-interieur">
+          <div>
+            <h2>
+              Et si votre prochaine culture<br />commençait par votre sol ?
+            </h2>
+            <p>
+              Comparez les besoins des cultures avec vos résultats d'analyse.
+            </p>
+          </div>
+          <a class="bouton" href="pages/recommandation.html"
+            >Choisir une culture <span aria-hidden="true">↗</span></a
+          >
         </div>
-        <a class="bouton" href="pages/recommandation.html"
-          >Choisir une culture <span aria-hidden="true">↗</span></a
-        >
       </section>
     </main>
 
