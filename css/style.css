@@ -382,6 +382,12 @@ img{
   object-fit: cover;
   border-radius: 16px;
 }
+video{
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  /* width: 100%; */
+  border-radius: 16px;
+}
 .bande-etapes {
   background: var(--green);
   color: #fff;
