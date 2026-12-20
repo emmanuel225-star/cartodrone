@@ -383,6 +383,7 @@ img{
   border-radius: 16px;
 }
 video{
+  display: block;
   aspect-ratio: 16/9;
   object-fit: cover;
   /* width: 100%; */
